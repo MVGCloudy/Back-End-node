@@ -17,7 +17,7 @@ from Render. Create a hosted MySQL-compatible database first. You can either:
 Create an empty database named `food_and_drink`, then import the included dump:
 
 ```bash
-mysql -h YOUR_DB_HOST -P 3306 -u YOUR_DB_USER -p food_and_drink < database/food_and_drink.sql
+mysql -h YOUR_DB_HOST -P 3306 -u YOUR_DB_USER -p food_and_drink < database/food_and_drink2.sql
 ```
 
 The command asks for the password without saving it in your terminal history.
